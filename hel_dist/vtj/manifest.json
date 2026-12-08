@@ -1,0 +1,16 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-scrm",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Scrm",
+  "assetsLibrary": "MeltCompsVue3ScrmMaterial",
+  "components": [
+    "ScrmWorkbench",
+    "ScrmContactPool",
+    "ScrmSopTimeline",
+    "ScrmGroupRadar"
+  ],
+  "material": "a65304b28525a736/material.js",
+  "hel": "a65304b28525a736/hel.js",
+  "umd": "a65304b28525a736/umd.js"
+}

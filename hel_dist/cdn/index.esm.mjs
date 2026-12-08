@@ -1,0 +1,1 @@
+import{exposeLib as c}from"hel-lib-proxy";const r="comps-vue3-scrm",o=c(r),m=o.ScrmWorkbench,t=o.ScrmContactPool,n=o.ScrmSopTimeline,e=o.ScrmGroupRadar;export{t as ScrmContactPool,e as ScrmGroupRadar,n as ScrmSopTimeline,m as ScrmWorkbench,o as default,o as dtlib};
